@@ -1,6 +1,6 @@
 We will rely on an example to illustrate how to use the **timeSeriesClassification** package to clasify time series data. 
 
-# Example
+# Classification example
 
 Download the [ECG5000](http://www.timeseriesclassification.com/description.php?Dataset=ECG5000) dataset.
 
