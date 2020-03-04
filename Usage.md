@@ -25,11 +25,11 @@ BTW, the accuracy using 1NN with the Euclidean Distance instead of DTW for this 
 # Preprocess example
 
 For using the **NumerosityReduction** filter. In the Weka explorer go to Choose > weka > filters > supervised >
-instance > NumerosityReduction and select the percentage of instances to be removed
+instance > **NumerosityReduction** and select the percentage of instances to be removed
 
 ![Weka Preprocess](https://github.com/cesarsotovalero/cesarsotovalero.github.io/blob/master/img/posts/time_series_classification/weka_preprocess.png)
 
-After applying the filter with percentage = 50, the dataset will contain half of the instances, while preserving the representativeness of the classes for classification
+After applying the filter with **percentageToRemove** = 50, the dataset will contain half of the original instances, while preserving the representativeness of each one of the classes for classification
 
 ![Weka Preprocess](https://github.com/cesarsotovalero/cesarsotovalero.github.io/blob/master/img/posts/time_series_classification/weka_reduced.png)
 
