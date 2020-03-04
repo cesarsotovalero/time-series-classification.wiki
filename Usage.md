@@ -1,4 +1,4 @@
-We will use an example to illustrate how to use the **timeSeriesClassification" features. 
+We will rely on an example to illustrate how to use the **timeSeriesClassification** package to clasify time series data. 
 
 # Example
 
