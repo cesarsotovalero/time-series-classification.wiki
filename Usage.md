@@ -20,6 +20,8 @@ Now you can run the classifier with the **DTWDistance** function, you should obt
 
 ![DTWSearch Results](https://github.com/cesarsotovalero/cesarsotovalero.github.io/blob/master/img/posts/time_series_classification/weka_dtw_result.png)
 
+# Preprocessing example
 
+TODO
 
  
