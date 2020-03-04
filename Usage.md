@@ -20,8 +20,16 @@ Now you can run the classifier with the **DTWDistance** function, you should obt
 
 ![DTWSearch Results](https://github.com/cesarsotovalero/cesarsotovalero.github.io/blob/master/img/posts/time_series_classification/weka_dtw_result.png)
 
+BTW, the accuracy using 1NN with the Euclidean Distance instead of DTW for this dataset is 92.2444%.
+
 # Preprocess example
 
-TODO
+For using the **NumerosityReduction** filter. In the Weka explorer go to Choose > weka > filters > supervised >
+instance > NumerosityReduction and select the percentage of instances to be removed
 
- 
+![Weka Preprocess](https://github.com/cesarsotovalero/cesarsotovalero.github.io/blob/master/img/posts/time_series_classification/weka_preprocess.png)
+
+After applying the filter with percentage = 50, the dataset will contain half of the instances, while preserving the representativeness of the classes for classification
+
+![Weka Preprocess](https://github.com/cesarsotovalero/cesarsotovalero.github.io/blob/master/img/posts/time_series_classification/weka_reduced.png)
+
