@@ -10,4 +10,4 @@ cd timeSeriesClassification
 tar timeSeriesClassification -C ~/wekafiles/packages  
 ```
 
-After this, open Weka normally. The **timeseriesClassification** package will be automatically loaded and its features should be available through the GUI and CLI interfaces.
+After this, open Weka normally. The **timeseriesClassification** package will be automatically loaded and its features should be available through the GUI and CLI user Weka interfaces.
